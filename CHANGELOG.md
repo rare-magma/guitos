@@ -1,3 +1,19 @@
+## 1.7.11 (2026-12-02)
+
+#### Bug Fixes
+
+* bump the deps-prod group with 6 updates (#283) (d55d21d1)
+* bump sigstore/cosign-installer from 4.1.2 to 4.1.4 (#282) (7a7450ea)
+
+#### Chores
+
+* **release:** 1.7.10 (8330892b)
+
+#### CI
+
+* lock gh actions (#281) (ca48fe38)
+
+
 ## 1.7.10 (2026-11-21)
 
 #### Bug Fixes
