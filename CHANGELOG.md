@@ -1,3 +1,14 @@
+## 1.7.12 (2026-12-02)
+
+#### Bug Fixes
+
+* bump the deps-dev group with 13 updates (#284) (88eba971)
+
+#### Chores
+
+* **release:** 1.7.11 (8c502b40)
+
+
 ## 1.7.11 (2026-12-02)
 
 #### Bug Fixes
