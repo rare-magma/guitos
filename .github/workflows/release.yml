@@ -91,7 +91,7 @@ jobs:
         run: mv build guitos && zip -r guitos-v${{ steps.semrel.outputs.version }}.zip guitos/*
 
       - name: Install cosign
-        uses: sigstore/cosign-installer@v4.1.2
+        uses: sigstore/cosign-installer@v4.1.4
 
       - name: Sign bundle
         if: steps.semrel.outputs.version != ''
