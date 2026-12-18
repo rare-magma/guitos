@@ -1,8 +1,9 @@
+import { PwaInstallProvider } from "@guitos/context/PwaInstallContext";
 import { BudgetMother } from "@guitos/domain/budget.mother";
 import { LandingPage } from "@guitos/sections/LandingPage/LandingPage";
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { setBudgetMock } from "../../../setupTests";
 
 describe("LandingPage", () => {
@@ -17,6 +18,21 @@ describe("LandingPage", () => {
     expect(
       screen.getByLabelText("help (opens in a new tab)"),
     ).toBeInTheDocument();
+  });
+
+  it("offers installation on the Getting Started screen when available", async () => {
+    const prompt = vi.fn().mockResolvedValue({ outcome: "accepted" });
+    const event = Object.assign(
+      new Event("beforeinstallprompt", { cancelable: true }),
+      { prompt },
+    );
+    render(<PwaInstallProvider>{comp}</PwaInstallProvider>);
+    expect(
+      screen.queryByRole("button", { name: "Install app" }),
+    ).not.toBeInTheDocument();
+    fireEvent(window, event);
+    await userEvent.click(screen.getByRole("button", { name: "Install app" }));
+    expect(prompt).toHaveBeenCalledTimes(1);
   });
 
   it("triggers new budget", async () => {

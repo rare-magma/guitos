@@ -1,4 +1,5 @@
 import { useConfig } from "@guitos/context/ConfigContext";
+import { usePwaInstall } from "@guitos/context/PwaInstallContext";
 import { UserOptions } from "@guitos/domain/userOptions";
 import { useDB } from "@guitos/hooks/useDB";
 import { useRef } from "react";
@@ -24,6 +25,7 @@ interface NavBarSettingsProps {
 export function NavBarSettings({ expanded }: NavBarSettingsProps) {
   const { userOptions, setUserOptions } = useConfig();
   const { saveCurrencyOption } = useDB();
+  const install = usePwaInstall();
   const settingsButtonRef = useRef<HTMLButtonElement>(null);
   const versionRef = useRef<HTMLAnchorElement>(null);
 
@@ -82,6 +84,16 @@ export function NavBarSettings({ expanded }: NavBarSettingsProps) {
                     />
                   </InputGroup>
                 </Stack>
+                {install && (
+                  <Button
+                    size="sm"
+                    variant="outline-primary"
+                    type="button"
+                    onClick={install}
+                  >
+                    Install app
+                  </Button>
+                )}
                 <OverlayTrigger
                   delay={250}
                   placement="bottom"

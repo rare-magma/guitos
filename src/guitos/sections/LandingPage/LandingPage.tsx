@@ -2,6 +2,7 @@ import type React from "react";
 import { useRef } from "react";
 import { Button, Container, Form, Row, Stack } from "react-bootstrap";
 import "./LandingPage.css";
+import { usePwaInstall } from "@guitos/context/PwaInstallContext";
 import { useDB } from "@guitos/hooks/useDB";
 import { useWindowSize } from "@guitos/hooks/useWindowSize";
 import { Loading } from "@guitos/sections/Loading/Loading";
@@ -17,6 +18,7 @@ export function LandingPage({
 }: LandingPageProps) {
   const inputRef = useRef<HTMLInputElement>(null);
   const { createBudget, handleImport } = useDB();
+  const install = usePwaInstall();
   const size = useWindowSize();
   const verticalScreen = size.width < 1000;
   const buttonWidth = verticalScreen ? "w-50" : "w-25";
@@ -71,6 +73,16 @@ export function LandingPage({
                   style={{ display: "none" }}
                 />
               </Form.Group>
+              {install && (
+                <Button
+                  className={`${buttonWidth} align-self-center text-nowrap`}
+                  variant="outline-primary"
+                  type="button"
+                  onClick={install}
+                >
+                  Install app
+                </Button>
+              )}
               <Button
                 className={`${buttonWidth} align-self-center text-nowrap`}
                 aria-label="help (opens in a new tab)"

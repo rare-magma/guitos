@@ -23,6 +23,7 @@ export default defineConfig((_) => {
       react(),
       VitePWA({
         manifest: {
+          id: "/",
           theme_color: "#343746",
           background_color: "#343746",
           display: "standalone",

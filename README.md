@@ -77,10 +77,12 @@ guitos is [portuguese slang](https://en.wiktionary.org/wiki/guito) for money/cas
 
 ### Installation
 
-It's not necessary to install anything in order to use this app.
+You can use [guitos.app](https://guitos.app) without installing it. To install it as a web app for offline use:
 
-However, if you'd like to use it offline, follow the instructions for your device on:
-[web.dev](https://web.dev/learn/pwa/installation#desktop_installation) or use the [container image](#container)
+1. Select **Install app** on the Getting Started screen. If you already have a budget, open **Settings** (the gear icon) and select **Install app**.
+2. Confirm the installation in your browser.
+
+If the button does not appear and the app is not installed, see the [browser installation instructions for your device](https://web.dev/learn/pwa/installation). To self-host guitos, use the [container image](#container).
 
 ## Usage
 
