@@ -85,6 +85,26 @@ export function CalculateButton({
       trigger="click"
       key={`${itemForm.id}-${label}-calculate-button-overlay-trigger`}
       placement="top"
+      flip={true}
+      popperConfig={{
+        modifiers: [
+          {
+            name: "preventOverflow",
+            // Shift vertically when the expanded history does not fit on either side.
+            options: { altAxis: true, tether: false },
+          },
+          {
+            name: "updateOnResize",
+            enabled: true,
+            phase: "write",
+            effect: ({ state, instance }) => {
+              const observer = new ResizeObserver(() => void instance.update());
+              observer.observe(state.elements.popper);
+              return () => observer.disconnect();
+            },
+          },
+        ],
+      }}
       rootClose={true}
       overlay={
         <Popover id={"popover-calculate-button"}>
