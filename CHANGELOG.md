@@ -1,3 +1,14 @@
+## 1.7.13 (2026-12-18)
+
+#### Bug Fixes
+
+* tooltip shown out of boundaries (f2548aca)
+
+#### Chores
+
+* **release:** 1.7.12 (176c55c8)
+
+
 ## 1.7.12 (2026-12-02)
 
 #### Bug Fixes
