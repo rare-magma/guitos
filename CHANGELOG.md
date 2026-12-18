@@ -1,3 +1,14 @@
+## 1.8.0 (2026-12-18)
+
+#### Feature
+
+* add install button (2f3fcfed)
+
+#### Chores
+
+* **release:** 1.7.13 (213cd80b)
+
+
 ## 1.7.13 (2026-12-18)
 
 #### Bug Fixes

@@ -76,5 +76,5 @@
     "knip": "pnpm dlx knip"
   },
   "type": "module",
-  "version": "1.7.13"
+  "version": "1.8.0"
 }
