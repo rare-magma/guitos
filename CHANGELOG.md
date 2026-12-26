@@ -1,3 +1,14 @@
+## 1.9.1 (2026-12-26)
+
+#### Bug Fixes
+
+* link style and wording (5e788cd4)
+
+#### Chores
+
+* **release:** 1.9.0 (56dd75a7)
+
+
 ## 1.9.0 (2026-12-26)
 
 #### Feature
