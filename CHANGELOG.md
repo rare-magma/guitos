@@ -1,3 +1,18 @@
+## 1.9.0 (2026-12-26)
+
+#### Feature
+
+* migration to guitos.onun.tech (1cf819f5)
+
+#### Styles
+
+* format (90d4d1e6)
+
+#### Chores
+
+* **release:** 1.8.1 (33a51981)
+
+
 ## 1.8.1 (2026-12-22)
 
 #### Bug Fixes
