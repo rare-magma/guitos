@@ -3,7 +3,6 @@ description: Builds docker image and pushes to GHCR
 runs:
   using: "composite"
   steps:
-
     - name: Authenticate to GHCR
       shell: bash
       run: |

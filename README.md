@@ -77,12 +77,22 @@ guitos is [portuguese slang](https://en.wiktionary.org/wiki/guito) for money/cas
 
 ### Installation
 
-You can use [guitos.app](https://guitos.app) without installing it. To install it as a web app for offline use:
+You can use [guitos.onun.tech](https://guitos.onun.tech) without installing it. [guitos.app](https://guitos.app) remains available during the domain transition (March 2027). To install it as a web app for offline use:
 
 1. Select **Install app** on the Getting Started screen. If you already have a budget, open **Settings** (the gear icon) and select **Install app**.
 2. Confirm the installation in your browser.
 
 If the button does not appear and the app is not installed, see the [browser installation instructions for your device](https://web.dev/learn/pwa/installation). To self-host guitos, use the [container image](#container).
+
+### Move from guitos.app to guitos.onun.tech
+
+The two domains store data separately in your browser. Changes on one domain do not appear on the other.
+
+1. On [guitos.app](https://guitos.app), open the import/export panel and export your budgets as JSON. Keep this backup.
+2. On [guitos.onun.tech](https://guitos.onun.tech), import the JSON file and check your budgets.
+3. Set your preferences again and install the app from the new domain if needed. Calculation history is not included in the budget export.
+
+Do this before guitos.app is removed (March 2027).
 
 ## Usage
 
@@ -100,7 +110,7 @@ There I can see an overview of the evolution of several metrics such as `savings
 
 ### Starting from scratch
 
-1. Visit [guitos.app](https://guitos.app)
+1. Visit [guitos.onun.tech](https://guitos.onun.tech)
 2. Create a new budget and name it according to your preferred budget period
    - ideally in one of the following formats: `YYYY-MM` or `YYYY-WN`
 3. Input your revenue for the respective period (salary, sales, etc.)
@@ -110,7 +120,7 @@ There I can see an overview of the evolution of several metrics such as `savings
 
 ### In case you have a backup/would like to import data from another source
 
-1. Visit [guitos.app](https://guitos.app)
+1. Visit [guitos.onun.tech](https://guitos.onun.tech)
 2. Import data from single/multiple CSV files or a single JSON file.
    Make sure they follow the required structure:
 
@@ -194,7 +204,7 @@ Keyboard shortcuts can be triggered when no input field is selected.
 - The undo/redo functionality cannot fix every single action. Export frequently to avoid data loss!
 - To undo the deletion of a budget click the undo button in the notification shown just after the action.
   - As soon as the notification fades (after 60 seconds) the undo action is not possible anymore.
-- guitos tries to load an existing budget when visiting `guitos.app/budget-name`
+- guitos tries to load an existing budget when visiting `guitos.onun.tech/budget-name`
   - it will also try to load the budget that was last visited if none is specified in the URL
 - The interface theme is set automatically by your browser and/or operating system's configuration.
 - The currency is initially selected according to your browser's preferred languages.
@@ -217,6 +227,7 @@ The AI will analyze your data and could provide comprehensive insights with foll
 
 ```markdown
 Analyze the year to date period and:
+
 1. Identify potential budgeting issues.
 2. Suggest improvements for decreasing the total expenses per month.
 3. Note areas that follow bad practices.

@@ -3,9 +3,20 @@ body {
   color: var(--textcolor);
 }
 
+.domain-notice {
+  background: var(--lightbgcolor);
+  border-bottom: 1px solid var(--comment);
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+
 a {
   color: var(--selection);
   text-decoration: none;
+}
+
+.domain-notice a {
+  text-decoration: underline;
 }
 
 a:hover {
