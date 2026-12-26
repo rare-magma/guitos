@@ -24,10 +24,9 @@ export function App() {
                       guitos is moving to{" "}
                       <a href="https://guitos.onun.tech">guitos.onun.tech</a>.
                     </strong>{" "}
-                    guitos.app domain will be removed in March 2027. The domains
+                    The guitos.app domain will be removed in March 2027. The domains
                     store data separately: export your budgets as JSON on
-                    guitos.app, then import them on the new site and check them.
-                    Keep your backup. Set your preferences again and reinstall
+                    guitos.app, then import them on the new site and check them and reinstall
                     the app if needed.
                   </aside>
                 )}

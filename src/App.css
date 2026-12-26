@@ -17,6 +17,7 @@ a {
 
 .domain-notice a {
   text-decoration: underline;
+  color: var(--highlight);
 }
 
 a:hover {
