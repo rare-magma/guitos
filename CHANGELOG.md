@@ -1,3 +1,25 @@
+## 1.8.1 (2026-12-22)
+
+#### Bug Fixes
+
+* bump papaparse from 5.7.0 to 5.7.1 (#285) (fb9f2de6)
+
+#### Chores
+
+* **release:** 1.8.0 (fe6eb7d4)
+
+
+## 1.8.0 (2026-12-18)
+
+#### Feature
+
+* add install button (2f3fcfed)
+
+#### Chores
+
+* **release:** 1.7.13 (213cd80b)
+
+
 ## 1.7.13 (2026-12-18)
 
 #### Bug Fixes
