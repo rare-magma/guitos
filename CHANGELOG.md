@@ -1,3 +1,14 @@
+## 1.9.2 (2027-01-02)
+
+#### Bug Fixes
+
+* bump the deps-prod group with 6 updates (#286) (c6a3e275)
+
+#### Chores
+
+* **release:** 1.9.1 (475957ca)
+
+
 ## 1.9.1 (2026-12-26)
 
 #### Bug Fixes
