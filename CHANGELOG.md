@@ -1,3 +1,14 @@
+## 1.9.3 (2027-01-02)
+
+#### Bug Fixes
+
+* bump the deps-dev group across 1 directory with 13 updates (#287) (0f690879)
+
+#### Chores
+
+* **release:** 1.9.2 (336a4d70)
+
+
 ## 1.9.2 (2027-01-02)
 
 #### Bug Fixes
