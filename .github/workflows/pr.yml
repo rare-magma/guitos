@@ -16,7 +16,7 @@ jobs:
       contents: read
     runs-on: ubuntu-latest
     container:
-      image: mcr.microsoft.com/playwright:v1.65.1@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579 # ratchet:mcr.microsoft.com/playwright:v1.65.1
+      image: mcr.microsoft.com/playwright:v1.66.1@sha256:07fc423d482c7c7f6d901f2f0ed3b1c8d091210f10d413a4ea03d8d3a24ec8d7 # ratchet:mcr.microsoft.com/playwright:v1.66.1
     steps:
       - uses: actions/checkout@v7.0.1
         with:
